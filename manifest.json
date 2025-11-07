@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Email Carbon Footprint Tracker",
+  "version": "1.0",
+  "description": "Estimates CO2 emissions from your emails.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "action": {
+    "default_popup": "src/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["src/content.js"]
+    }
+  ]
+}
