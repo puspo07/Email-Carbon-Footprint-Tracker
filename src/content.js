@@ -1,4 +1,3 @@
-// content_script.js
 (function scanEmails() {
     // Select all visible email rows (Gmail example, adjust if needed)
     const emailRows = document.querySelectorAll("tr.zA"); 
