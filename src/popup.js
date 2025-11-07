@@ -1,4 +1,3 @@
-// popup.js
 document.addEventListener("DOMContentLoaded", () => {
     chrome.storage.local.get(["emailCount"], (data) => {
         const emailCount = data.emailCount || 0;
